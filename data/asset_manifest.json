@@ -31,7 +31,7 @@
       "Lava",
       "Emerald",
       "White",
-      "Black"
+      "Purple"
     ]
   },
   "background_value_rows": {
@@ -97,7 +97,9 @@
         1080,
         1200,
         1316
-      ]
+      ],
+      "purple_column_source": "Uploaded standalone purple Cat column",
+      "purple_column_source_path": "ghostwriter_images/context/8372eef6-39da-5319-ba74-945a9d50e3ea.png"
     },
     "2": {
       "name": "Eagle",
@@ -10147,6 +10149,7 @@
     "Bird (B) uses the supplied Eagle sheet. Existing puzzle letters and values unchanged.",
     "Art has no source column: labeled Hologram proxy. Cat Purple has no source column: labeled Black proxy. Silver background has no source row: labeled Brown proxy.",
     "Blue uses dark blue row 5; lime and cyan are extra source colors. White uses row 11.",
-    "Elephant source begins with a cropped red row; bottom rows of several sheets are slightly truncated. Crops preserve supplied artwork; no invented restoration."
+    "Elephant source begins with a cropped red row; bottom rows of several sheets are slightly truncated. Crops preserve supplied artwork; no invented restoration.",
+    "Updated per user request: Cat last type column now uses the uploaded standalone purple Cat column artwork as its direct source."
   ]
 }
