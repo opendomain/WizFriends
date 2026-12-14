@@ -55,7 +55,7 @@
       "6": 6,
       "7": 7,
       "8": 8,
-      "9": 4
+      "9": null
     },
     "Cat": {
       "1": 5,
@@ -66,7 +66,7 @@
       "6": 6,
       "7": 7,
       "8": 8,
-      "9": 4
+      "9": null
     }
   },
   "characters": {
@@ -1293,14 +1293,13 @@
         9,
         1
       ],
-      "path": "images/placeholders/CAR.png",
-      "source_tile": "images/tiles/C1_r01_c04.png",
-      "source_row": 1,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "CAP": {
       "values": [
@@ -1308,14 +1307,13 @@
         9,
         2
       ],
-      "path": "images/placeholders/CAP.png",
-      "source_tile": "images/tiles/C1_r02_c04.png",
-      "source_row": 2,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "CAG": {
       "values": [
@@ -1323,14 +1321,13 @@
         9,
         3
       ],
-      "path": "images/placeholders/CAG.png",
-      "source_tile": "images/tiles/C1_r03_c04.png",
-      "source_row": 3,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "CAB": {
       "values": [
@@ -1338,14 +1335,13 @@
         9,
         4
       ],
-      "path": "images/placeholders/CAB.png",
-      "source_tile": "images/tiles/C1_r05_c04.png",
-      "source_row": 5,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "CAY": {
       "values": [
@@ -1353,14 +1349,13 @@
         9,
         5
       ],
-      "path": "images/placeholders/CAY.png",
-      "source_tile": "images/tiles/C1_r07_c04.png",
-      "source_row": 7,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "CAO": {
       "values": [
@@ -1368,14 +1363,13 @@
         9,
         6
       ],
-      "path": "images/placeholders/CAO.png",
-      "source_tile": "images/tiles/C1_r08_c04.png",
-      "source_row": 8,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "CAV": {
       "values": [
@@ -1383,14 +1377,13 @@
         9,
         7
       ],
-      "path": "images/placeholders/CAV.png",
-      "source_tile": "images/tiles/C1_r09_c04.png",
-      "source_row": 9,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "CAS": {
       "values": [
@@ -1398,15 +1391,13 @@
         9,
         8
       ],
-      "path": "images/placeholders/CAS.png",
-      "source_tile": "images/tiles/C1_r10_c04.png",
-      "source_row": 10,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY",
-        "SILVER: BROWN PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "CAW": {
       "values": [
@@ -1414,14 +1405,13 @@
         9,
         9
       ],
-      "path": "images/placeholders/CAW.png",
-      "source_tile": "images/tiles/C1_r11_c04.png",
-      "source_row": 11,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "BLR": {
       "values": [
@@ -2381,14 +2371,13 @@
         9,
         1
       ],
-      "path": "images/placeholders/BAR.png",
-      "source_tile": "images/tiles/C2_r01_c04.png",
-      "source_row": 1,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "BAP": {
       "values": [
@@ -2396,14 +2385,13 @@
         9,
         2
       ],
-      "path": "images/placeholders/BAP.png",
-      "source_tile": "images/tiles/C2_r02_c04.png",
-      "source_row": 2,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "BAG": {
       "values": [
@@ -2411,14 +2399,13 @@
         9,
         3
       ],
-      "path": "images/placeholders/BAG.png",
-      "source_tile": "images/tiles/C2_r03_c04.png",
-      "source_row": 3,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "BAB": {
       "values": [
@@ -2426,14 +2413,13 @@
         9,
         4
       ],
-      "path": "images/placeholders/BAB.png",
-      "source_tile": "images/tiles/C2_r05_c04.png",
-      "source_row": 5,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "BAY": {
       "values": [
@@ -2441,14 +2427,13 @@
         9,
         5
       ],
-      "path": "images/placeholders/BAY.png",
-      "source_tile": "images/tiles/C2_r07_c04.png",
-      "source_row": 7,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "BAO": {
       "values": [
@@ -2456,14 +2441,13 @@
         9,
         6
       ],
-      "path": "images/placeholders/BAO.png",
-      "source_tile": "images/tiles/C2_r08_c04.png",
-      "source_row": 8,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "BAV": {
       "values": [
@@ -2471,14 +2455,13 @@
         9,
         7
       ],
-      "path": "images/placeholders/BAV.png",
-      "source_tile": "images/tiles/C2_r09_c04.png",
-      "source_row": 9,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "BAS": {
       "values": [
@@ -2486,15 +2469,13 @@
         9,
         8
       ],
-      "path": "images/placeholders/BAS.png",
-      "source_tile": "images/tiles/C2_r10_c04.png",
-      "source_row": 10,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY",
-        "SILVER: BROWN PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "BAW": {
       "values": [
@@ -2502,14 +2483,13 @@
         9,
         9
       ],
-      "path": "images/placeholders/BAW.png",
-      "source_tile": "images/tiles/C2_r11_c04.png",
-      "source_row": 11,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "ELR": {
       "values": [
@@ -3469,14 +3449,13 @@
         9,
         1
       ],
-      "path": "images/placeholders/EAR.png",
-      "source_tile": "images/tiles/C3_r01_c04.png",
-      "source_row": 1,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "EAP": {
       "values": [
@@ -3484,14 +3463,13 @@
         9,
         2
       ],
-      "path": "images/placeholders/EAP.png",
-      "source_tile": "images/tiles/C3_r02_c04.png",
-      "source_row": 2,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "EAG": {
       "values": [
@@ -3499,14 +3477,13 @@
         9,
         3
       ],
-      "path": "images/placeholders/EAG.png",
-      "source_tile": "images/tiles/C3_r03_c04.png",
-      "source_row": 3,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "EAB": {
       "values": [
@@ -3514,14 +3491,13 @@
         9,
         4
       ],
-      "path": "images/placeholders/EAB.png",
-      "source_tile": "images/tiles/C3_r05_c04.png",
-      "source_row": 5,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "EAY": {
       "values": [
@@ -3529,14 +3505,13 @@
         9,
         5
       ],
-      "path": "images/placeholders/EAY.png",
-      "source_tile": "images/tiles/C3_r07_c04.png",
-      "source_row": 7,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "EAO": {
       "values": [
@@ -3544,14 +3519,13 @@
         9,
         6
       ],
-      "path": "images/placeholders/EAO.png",
-      "source_tile": "images/tiles/C3_r08_c04.png",
-      "source_row": 8,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "EAV": {
       "values": [
@@ -3559,14 +3533,13 @@
         9,
         7
       ],
-      "path": "images/placeholders/EAV.png",
-      "source_tile": "images/tiles/C3_r09_c04.png",
-      "source_row": 9,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "EAS": {
       "values": [
@@ -3574,15 +3547,13 @@
         9,
         8
       ],
-      "path": "images/placeholders/EAS.png",
-      "source_tile": "images/tiles/C3_r10_c04.png",
-      "source_row": 10,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY",
-        "SILVER: BROWN PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "EAW": {
       "values": [
@@ -3590,14 +3561,13 @@
         9,
         9
       ],
-      "path": "images/placeholders/EAW.png",
-      "source_tile": "images/tiles/C3_r11_c04.png",
-      "source_row": 11,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "FLR": {
       "values": [
@@ -4557,14 +4527,13 @@
         9,
         1
       ],
-      "path": "images/placeholders/FAR.png",
-      "source_tile": "images/tiles/C4_r01_c04.png",
-      "source_row": 1,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "FAP": {
       "values": [
@@ -4572,14 +4541,13 @@
         9,
         2
       ],
-      "path": "images/placeholders/FAP.png",
-      "source_tile": "images/tiles/C4_r02_c04.png",
-      "source_row": 2,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "FAG": {
       "values": [
@@ -4587,14 +4555,13 @@
         9,
         3
       ],
-      "path": "images/placeholders/FAG.png",
-      "source_tile": "images/tiles/C4_r03_c04.png",
-      "source_row": 3,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "FAB": {
       "values": [
@@ -4602,14 +4569,13 @@
         9,
         4
       ],
-      "path": "images/placeholders/FAB.png",
-      "source_tile": "images/tiles/C4_r05_c04.png",
-      "source_row": 5,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "FAY": {
       "values": [
@@ -4617,14 +4583,13 @@
         9,
         5
       ],
-      "path": "images/placeholders/FAY.png",
-      "source_tile": "images/tiles/C4_r07_c04.png",
-      "source_row": 7,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "FAO": {
       "values": [
@@ -4632,14 +4597,13 @@
         9,
         6
       ],
-      "path": "images/placeholders/FAO.png",
-      "source_tile": "images/tiles/C4_r08_c04.png",
-      "source_row": 8,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "FAV": {
       "values": [
@@ -4647,14 +4611,13 @@
         9,
         7
       ],
-      "path": "images/placeholders/FAV.png",
-      "source_tile": "images/tiles/C4_r09_c04.png",
-      "source_row": 9,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "FAS": {
       "values": [
@@ -4662,15 +4625,13 @@
         9,
         8
       ],
-      "path": "images/placeholders/FAS.png",
-      "source_tile": "images/tiles/C4_r10_c04.png",
-      "source_row": 10,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY",
-        "SILVER: BROWN PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "FAW": {
       "values": [
@@ -4678,14 +4639,13 @@
         9,
         9
       ],
-      "path": "images/placeholders/FAW.png",
-      "source_tile": "images/tiles/C4_r11_c04.png",
-      "source_row": 11,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "HLR": {
       "values": [
@@ -5645,14 +5605,13 @@
         9,
         1
       ],
-      "path": "images/placeholders/HAR.png",
-      "source_tile": "images/tiles/C5_r01_c04.png",
-      "source_row": 1,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "HAP": {
       "values": [
@@ -5660,14 +5619,13 @@
         9,
         2
       ],
-      "path": "images/placeholders/HAP.png",
-      "source_tile": "images/tiles/C5_r02_c04.png",
-      "source_row": 2,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "HAG": {
       "values": [
@@ -5675,14 +5633,13 @@
         9,
         3
       ],
-      "path": "images/placeholders/HAG.png",
-      "source_tile": "images/tiles/C5_r03_c04.png",
-      "source_row": 3,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "HAB": {
       "values": [
@@ -5690,14 +5647,13 @@
         9,
         4
       ],
-      "path": "images/placeholders/HAB.png",
-      "source_tile": "images/tiles/C5_r05_c04.png",
-      "source_row": 5,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "HAY": {
       "values": [
@@ -5705,14 +5661,13 @@
         9,
         5
       ],
-      "path": "images/placeholders/HAY.png",
-      "source_tile": "images/tiles/C5_r07_c04.png",
-      "source_row": 7,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "HAO": {
       "values": [
@@ -5720,14 +5675,13 @@
         9,
         6
       ],
-      "path": "images/placeholders/HAO.png",
-      "source_tile": "images/tiles/C5_r08_c04.png",
-      "source_row": 8,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "HAV": {
       "values": [
@@ -5735,14 +5689,13 @@
         9,
         7
       ],
-      "path": "images/placeholders/HAV.png",
-      "source_tile": "images/tiles/C5_r09_c04.png",
-      "source_row": 9,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "HAS": {
       "values": [
@@ -5750,15 +5703,13 @@
         9,
         8
       ],
-      "path": "images/placeholders/HAS.png",
-      "source_tile": "images/tiles/C5_r10_c04.png",
-      "source_row": 10,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY",
-        "SILVER: BROWN PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "HAW": {
       "values": [
@@ -5766,14 +5717,13 @@
         9,
         9
       ],
-      "path": "images/placeholders/HAW.png",
-      "source_tile": "images/tiles/C5_r11_c04.png",
-      "source_row": 11,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "NLR": {
       "values": [
@@ -6733,14 +6683,13 @@
         9,
         1
       ],
-      "path": "images/placeholders/NAR.png",
-      "source_tile": "images/tiles/C6_r01_c04.png",
-      "source_row": 1,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "NAP": {
       "values": [
@@ -6748,14 +6697,13 @@
         9,
         2
       ],
-      "path": "images/placeholders/NAP.png",
-      "source_tile": "images/tiles/C6_r02_c04.png",
-      "source_row": 2,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "NAG": {
       "values": [
@@ -6763,14 +6711,13 @@
         9,
         3
       ],
-      "path": "images/placeholders/NAG.png",
-      "source_tile": "images/tiles/C6_r03_c04.png",
-      "source_row": 3,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "NAB": {
       "values": [
@@ -6778,14 +6725,13 @@
         9,
         4
       ],
-      "path": "images/placeholders/NAB.png",
-      "source_tile": "images/tiles/C6_r05_c04.png",
-      "source_row": 5,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "NAY": {
       "values": [
@@ -6793,14 +6739,13 @@
         9,
         5
       ],
-      "path": "images/placeholders/NAY.png",
-      "source_tile": "images/tiles/C6_r07_c04.png",
-      "source_row": 7,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "NAO": {
       "values": [
@@ -6808,14 +6753,13 @@
         9,
         6
       ],
-      "path": "images/placeholders/NAO.png",
-      "source_tile": "images/tiles/C6_r08_c04.png",
-      "source_row": 8,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "NAV": {
       "values": [
@@ -6823,14 +6767,13 @@
         9,
         7
       ],
-      "path": "images/placeholders/NAV.png",
-      "source_tile": "images/tiles/C6_r09_c04.png",
-      "source_row": 9,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "NAS": {
       "values": [
@@ -6838,15 +6781,13 @@
         9,
         8
       ],
-      "path": "images/placeholders/NAS.png",
-      "source_tile": "images/tiles/C6_r10_c04.png",
-      "source_row": 10,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY",
-        "SILVER: BROWN PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "NAW": {
       "values": [
@@ -6854,14 +6795,13 @@
         9,
         9
       ],
-      "path": "images/placeholders/NAW.png",
-      "source_tile": "images/tiles/C6_r11_c04.png",
-      "source_row": 11,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "PLR": {
       "values": [
@@ -7821,14 +7761,13 @@
         9,
         1
       ],
-      "path": "images/placeholders/PAR.png",
-      "source_tile": "images/tiles/C7_r01_c04.png",
-      "source_row": 1,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "PAP": {
       "values": [
@@ -7836,14 +7775,13 @@
         9,
         2
       ],
-      "path": "images/placeholders/PAP.png",
-      "source_tile": "images/tiles/C7_r02_c04.png",
-      "source_row": 2,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "PAG": {
       "values": [
@@ -7851,14 +7789,13 @@
         9,
         3
       ],
-      "path": "images/placeholders/PAG.png",
-      "source_tile": "images/tiles/C7_r03_c04.png",
-      "source_row": 3,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "PAB": {
       "values": [
@@ -7866,14 +7803,13 @@
         9,
         4
       ],
-      "path": "images/placeholders/PAB.png",
-      "source_tile": "images/tiles/C7_r05_c04.png",
-      "source_row": 5,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "PAY": {
       "values": [
@@ -7881,14 +7817,13 @@
         9,
         5
       ],
-      "path": "images/placeholders/PAY.png",
-      "source_tile": "images/tiles/C7_r07_c04.png",
-      "source_row": 7,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "PAO": {
       "values": [
@@ -7896,14 +7831,13 @@
         9,
         6
       ],
-      "path": "images/placeholders/PAO.png",
-      "source_tile": "images/tiles/C7_r08_c04.png",
-      "source_row": 8,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "PAV": {
       "values": [
@@ -7911,14 +7845,13 @@
         9,
         7
       ],
-      "path": "images/placeholders/PAV.png",
-      "source_tile": "images/tiles/C7_r09_c04.png",
-      "source_row": 9,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "PAS": {
       "values": [
@@ -7926,15 +7859,13 @@
         9,
         8
       ],
-      "path": "images/placeholders/PAS.png",
-      "source_tile": "images/tiles/C7_r10_c04.png",
-      "source_row": 10,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY",
-        "SILVER: BROWN PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "PAW": {
       "values": [
@@ -7942,14 +7873,13 @@
         9,
         9
       ],
-      "path": "images/placeholders/PAW.png",
-      "source_tile": "images/tiles/C7_r11_c04.png",
-      "source_row": 11,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "RLR": {
       "values": [
@@ -8909,14 +8839,13 @@
         9,
         1
       ],
-      "path": "images/placeholders/RAR.png",
-      "source_tile": "images/tiles/C8_r01_c04.png",
-      "source_row": 1,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "RAP": {
       "values": [
@@ -8924,14 +8853,13 @@
         9,
         2
       ],
-      "path": "images/placeholders/RAP.png",
-      "source_tile": "images/tiles/C8_r02_c04.png",
-      "source_row": 2,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "RAG": {
       "values": [
@@ -8939,14 +8867,13 @@
         9,
         3
       ],
-      "path": "images/placeholders/RAG.png",
-      "source_tile": "images/tiles/C8_r03_c04.png",
-      "source_row": 3,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "RAB": {
       "values": [
@@ -8954,14 +8881,13 @@
         9,
         4
       ],
-      "path": "images/placeholders/RAB.png",
-      "source_tile": "images/tiles/C8_r05_c04.png",
-      "source_row": 5,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "RAY": {
       "values": [
@@ -8969,14 +8895,13 @@
         9,
         5
       ],
-      "path": "images/placeholders/RAY.png",
-      "source_tile": "images/tiles/C8_r07_c04.png",
-      "source_row": 7,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "RAO": {
       "values": [
@@ -8984,14 +8909,13 @@
         9,
         6
       ],
-      "path": "images/placeholders/RAO.png",
-      "source_tile": "images/tiles/C8_r08_c04.png",
-      "source_row": 8,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "RAV": {
       "values": [
@@ -8999,14 +8923,13 @@
         9,
         7
       ],
-      "path": "images/placeholders/RAV.png",
-      "source_tile": "images/tiles/C8_r09_c04.png",
-      "source_row": 9,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "RAS": {
       "values": [
@@ -9014,15 +8937,13 @@
         9,
         8
       ],
-      "path": "images/placeholders/RAS.png",
-      "source_tile": "images/tiles/C8_r10_c04.png",
-      "source_row": 10,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY",
-        "SILVER: BROWN PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "RAW": {
       "values": [
@@ -9030,14 +8951,13 @@
         9,
         9
       ],
-      "path": "images/placeholders/RAW.png",
-      "source_tile": "images/tiles/C8_r11_c04.png",
-      "source_row": 11,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "WLR": {
       "values": [
@@ -9997,14 +9917,13 @@
         9,
         1
       ],
-      "path": "images/placeholders/WAR.png",
-      "source_tile": "images/tiles/C9_r01_c04.png",
-      "source_row": 1,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "WAP": {
       "values": [
@@ -10012,14 +9931,13 @@
         9,
         2
       ],
-      "path": "images/placeholders/WAP.png",
-      "source_tile": "images/tiles/C9_r02_c04.png",
-      "source_row": 2,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "WAG": {
       "values": [
@@ -10027,14 +9945,13 @@
         9,
         3
       ],
-      "path": "images/placeholders/WAG.png",
-      "source_tile": "images/tiles/C9_r03_c04.png",
-      "source_row": 3,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "WAB": {
       "values": [
@@ -10042,14 +9959,13 @@
         9,
         4
       ],
-      "path": "images/placeholders/WAB.png",
-      "source_tile": "images/tiles/C9_r05_c04.png",
-      "source_row": 5,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "WAY": {
       "values": [
@@ -10057,14 +9973,13 @@
         9,
         5
       ],
-      "path": "images/placeholders/WAY.png",
-      "source_tile": "images/tiles/C9_r07_c04.png",
-      "source_row": 7,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "WAO": {
       "values": [
@@ -10072,14 +9987,13 @@
         9,
         6
       ],
-      "path": "images/placeholders/WAO.png",
-      "source_tile": "images/tiles/C9_r08_c04.png",
-      "source_row": 8,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "WAV": {
       "values": [
@@ -10087,14 +10001,13 @@
         9,
         7
       ],
-      "path": "images/placeholders/WAV.png",
-      "source_tile": "images/tiles/C9_r09_c04.png",
-      "source_row": 9,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "WAS": {
       "values": [
@@ -10102,15 +10015,13 @@
         9,
         8
       ],
-      "path": "images/placeholders/WAS.png",
-      "source_tile": "images/tiles/C9_r10_c04.png",
-      "source_row": 10,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY",
-        "SILVER: BROWN PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     },
     "WAW": {
       "values": [
@@ -10118,22 +10029,21 @@
         9,
         9
       ],
-      "path": "images/placeholders/WAW.png",
-      "source_tile": "images/tiles/C9_r11_c04.png",
-      "source_row": 11,
-      "source_column": 4,
-      "placeholder": true,
-      "warnings": [
-        "ART: HOLO PROXY"
-      ]
+      "path": null,
+      "source_tile": null,
+      "source_row": null,
+      "source_column": null,
+      "placeholder": false,
+      "warnings": [],
+      "display": "letters"
     }
   },
   "notes": [
     "Bird (B) uses the supplied Eagle sheet. Existing puzzle letters and values unchanged.",
-    "Art has no source column: labeled Hologram proxy. Cat Purple has no source column: labeled Black proxy. Silver background has no source row: labeled Brown proxy.",
     "Blue uses dark blue row 5; lime and cyan are extra source colors. White uses row 11.",
     "Elephant source begins with a cropped red row; bottom rows of several sheets are slightly truncated. Crops preserve supplied artwork; no invented restoration.",
     "Updated per user request: Cat last type column now uses the uploaded standalone purple Cat column artwork as its direct source.",
-    "Cat purple assets now use the uploaded standalone purple Cat column directly. Placeholder and manifest references for Cat + Purple were updated to remove the old black-cat proxy references."
+    "Cat purple assets now use the uploaded standalone purple Cat column directly. Placeholder and manifest references for Cat + Purple were updated to remove the old black-cat proxy references.",
+    "Art (type value 9, letter A) has no source artwork. All 81 Art combinations are text-only; no image or proxy is loaded. Silver backgrounds retain labeled Brown proxies for non-Art types only."
   ]
 }
