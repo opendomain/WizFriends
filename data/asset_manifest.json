@@ -55,7 +55,7 @@
       "6": 6,
       "7": 7,
       "8": 8,
-      "9": null
+      "9": "derived-from-7-white"
     },
     "Cat": {
       "1": 5,
@@ -66,7 +66,7 @@
       "6": 6,
       "7": 7,
       "8": 8,
-      "9": null
+      "9": "derived-from-7-white"
     }
   },
   "characters": {
@@ -1293,10 +1293,10 @@
         9,
         1
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/CAR.png",
+      "source_tile": "images/tiles/C1_r01_c09.png",
+      "source_row": 1,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -1307,10 +1307,10 @@
         9,
         2
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/CAP.png",
+      "source_tile": "images/tiles/C1_r02_c09.png",
+      "source_row": 2,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -1321,10 +1321,10 @@
         9,
         3
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/CAG.png",
+      "source_tile": "images/tiles/C1_r03_c09.png",
+      "source_row": 3,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -1335,10 +1335,10 @@
         9,
         4
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/CAB.png",
+      "source_tile": "images/tiles/C1_r05_c09.png",
+      "source_row": 5,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -1349,10 +1349,10 @@
         9,
         5
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/CAY.png",
+      "source_tile": "images/tiles/C1_r07_c09.png",
+      "source_row": 7,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -1363,10 +1363,10 @@
         9,
         6
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/CAO.png",
+      "source_tile": "images/tiles/C1_r08_c09.png",
+      "source_row": 8,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -1377,10 +1377,10 @@
         9,
         7
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/CAV.png",
+      "source_tile": "images/tiles/C1_r09_c09.png",
+      "source_row": 9,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -1391,12 +1391,14 @@
         9,
         8
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/CAS.png",
+      "source_tile": "images/tiles/C1_r10_c09.png",
+      "source_row": 10,
+      "source_column": 9,
       "placeholder": false,
-      "warnings": [],
+      "warnings": [
+        "SILVER: BROWN PROXY"
+      ],
       "display": "letters"
     },
     "CAW": {
@@ -1405,10 +1407,10 @@
         9,
         9
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/CAW.png",
+      "source_tile": "images/tiles/C1_r11_c09.png",
+      "source_row": 11,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -2371,10 +2373,10 @@
         9,
         1
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/BAR.png",
+      "source_tile": "images/tiles/C2_r01_c09.png",
+      "source_row": 1,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -2385,10 +2387,10 @@
         9,
         2
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/BAP.png",
+      "source_tile": "images/tiles/C2_r02_c09.png",
+      "source_row": 2,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -2399,10 +2401,10 @@
         9,
         3
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/BAG.png",
+      "source_tile": "images/tiles/C2_r03_c09.png",
+      "source_row": 3,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -2413,10 +2415,10 @@
         9,
         4
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/BAB.png",
+      "source_tile": "images/tiles/C2_r05_c09.png",
+      "source_row": 5,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -2427,10 +2429,10 @@
         9,
         5
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/BAY.png",
+      "source_tile": "images/tiles/C2_r07_c09.png",
+      "source_row": 7,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -2441,10 +2443,10 @@
         9,
         6
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/BAO.png",
+      "source_tile": "images/tiles/C2_r08_c09.png",
+      "source_row": 8,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -2455,10 +2457,10 @@
         9,
         7
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/BAV.png",
+      "source_tile": "images/tiles/C2_r09_c09.png",
+      "source_row": 9,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -2469,12 +2471,14 @@
         9,
         8
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/BAS.png",
+      "source_tile": "images/tiles/C2_r10_c09.png",
+      "source_row": 10,
+      "source_column": 9,
       "placeholder": false,
-      "warnings": [],
+      "warnings": [
+        "SILVER: BROWN PROXY"
+      ],
       "display": "letters"
     },
     "BAW": {
@@ -2483,10 +2487,10 @@
         9,
         9
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/BAW.png",
+      "source_tile": "images/tiles/C2_r11_c09.png",
+      "source_row": 11,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -3449,10 +3453,10 @@
         9,
         1
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/EAR.png",
+      "source_tile": "images/tiles/C3_r01_c09.png",
+      "source_row": 1,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -3463,10 +3467,10 @@
         9,
         2
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/EAP.png",
+      "source_tile": "images/tiles/C3_r02_c09.png",
+      "source_row": 2,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -3477,10 +3481,10 @@
         9,
         3
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/EAG.png",
+      "source_tile": "images/tiles/C3_r03_c09.png",
+      "source_row": 3,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -3491,10 +3495,10 @@
         9,
         4
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/EAB.png",
+      "source_tile": "images/tiles/C3_r05_c09.png",
+      "source_row": 5,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -3505,10 +3509,10 @@
         9,
         5
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/EAY.png",
+      "source_tile": "images/tiles/C3_r07_c09.png",
+      "source_row": 7,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -3519,10 +3523,10 @@
         9,
         6
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/EAO.png",
+      "source_tile": "images/tiles/C3_r08_c09.png",
+      "source_row": 8,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -3533,10 +3537,10 @@
         9,
         7
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/EAV.png",
+      "source_tile": "images/tiles/C3_r09_c09.png",
+      "source_row": 9,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -3547,12 +3551,14 @@
         9,
         8
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/EAS.png",
+      "source_tile": "images/tiles/C3_r10_c09.png",
+      "source_row": 10,
+      "source_column": 9,
       "placeholder": false,
-      "warnings": [],
+      "warnings": [
+        "SILVER: BROWN PROXY"
+      ],
       "display": "letters"
     },
     "EAW": {
@@ -3561,10 +3567,10 @@
         9,
         9
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/EAW.png",
+      "source_tile": "images/tiles/C3_r11_c09.png",
+      "source_row": 11,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -4527,10 +4533,10 @@
         9,
         1
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/FAR.png",
+      "source_tile": "images/tiles/C4_r01_c09.png",
+      "source_row": 1,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -4541,10 +4547,10 @@
         9,
         2
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/FAP.png",
+      "source_tile": "images/tiles/C4_r02_c09.png",
+      "source_row": 2,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -4555,10 +4561,10 @@
         9,
         3
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/FAG.png",
+      "source_tile": "images/tiles/C4_r03_c09.png",
+      "source_row": 3,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -4569,10 +4575,10 @@
         9,
         4
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/FAB.png",
+      "source_tile": "images/tiles/C4_r05_c09.png",
+      "source_row": 5,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -4583,10 +4589,10 @@
         9,
         5
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/FAY.png",
+      "source_tile": "images/tiles/C4_r07_c09.png",
+      "source_row": 7,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -4597,10 +4603,10 @@
         9,
         6
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/FAO.png",
+      "source_tile": "images/tiles/C4_r08_c09.png",
+      "source_row": 8,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -4611,10 +4617,10 @@
         9,
         7
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/FAV.png",
+      "source_tile": "images/tiles/C4_r09_c09.png",
+      "source_row": 9,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -4625,12 +4631,14 @@
         9,
         8
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/FAS.png",
+      "source_tile": "images/tiles/C4_r10_c09.png",
+      "source_row": 10,
+      "source_column": 9,
       "placeholder": false,
-      "warnings": [],
+      "warnings": [
+        "SILVER: BROWN PROXY"
+      ],
       "display": "letters"
     },
     "FAW": {
@@ -4639,10 +4647,10 @@
         9,
         9
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/FAW.png",
+      "source_tile": "images/tiles/C4_r11_c09.png",
+      "source_row": 11,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -5605,10 +5613,10 @@
         9,
         1
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/HAR.png",
+      "source_tile": "images/tiles/C5_r01_c09.png",
+      "source_row": 1,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -5619,10 +5627,10 @@
         9,
         2
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/HAP.png",
+      "source_tile": "images/tiles/C5_r02_c09.png",
+      "source_row": 2,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -5633,10 +5641,10 @@
         9,
         3
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/HAG.png",
+      "source_tile": "images/tiles/C5_r03_c09.png",
+      "source_row": 3,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -5647,10 +5655,10 @@
         9,
         4
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/HAB.png",
+      "source_tile": "images/tiles/C5_r05_c09.png",
+      "source_row": 5,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -5661,10 +5669,10 @@
         9,
         5
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/HAY.png",
+      "source_tile": "images/tiles/C5_r07_c09.png",
+      "source_row": 7,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -5675,10 +5683,10 @@
         9,
         6
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/HAO.png",
+      "source_tile": "images/tiles/C5_r08_c09.png",
+      "source_row": 8,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -5689,10 +5697,10 @@
         9,
         7
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/HAV.png",
+      "source_tile": "images/tiles/C5_r09_c09.png",
+      "source_row": 9,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -5703,12 +5711,14 @@
         9,
         8
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/HAS.png",
+      "source_tile": "images/tiles/C5_r10_c09.png",
+      "source_row": 10,
+      "source_column": 9,
       "placeholder": false,
-      "warnings": [],
+      "warnings": [
+        "SILVER: BROWN PROXY"
+      ],
       "display": "letters"
     },
     "HAW": {
@@ -5717,10 +5727,10 @@
         9,
         9
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/HAW.png",
+      "source_tile": "images/tiles/C5_r11_c09.png",
+      "source_row": 11,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -6683,10 +6693,10 @@
         9,
         1
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/NAR.png",
+      "source_tile": "images/tiles/C6_r01_c09.png",
+      "source_row": 1,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -6697,10 +6707,10 @@
         9,
         2
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/NAP.png",
+      "source_tile": "images/tiles/C6_r02_c09.png",
+      "source_row": 2,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -6711,10 +6721,10 @@
         9,
         3
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/NAG.png",
+      "source_tile": "images/tiles/C6_r03_c09.png",
+      "source_row": 3,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -6725,10 +6735,10 @@
         9,
         4
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/NAB.png",
+      "source_tile": "images/tiles/C6_r05_c09.png",
+      "source_row": 5,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -6739,10 +6749,10 @@
         9,
         5
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/NAY.png",
+      "source_tile": "images/tiles/C6_r07_c09.png",
+      "source_row": 7,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -6753,10 +6763,10 @@
         9,
         6
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/NAO.png",
+      "source_tile": "images/tiles/C6_r08_c09.png",
+      "source_row": 8,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -6767,10 +6777,10 @@
         9,
         7
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/NAV.png",
+      "source_tile": "images/tiles/C6_r09_c09.png",
+      "source_row": 9,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -6781,12 +6791,14 @@
         9,
         8
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/NAS.png",
+      "source_tile": "images/tiles/C6_r10_c09.png",
+      "source_row": 10,
+      "source_column": 9,
       "placeholder": false,
-      "warnings": [],
+      "warnings": [
+        "SILVER: BROWN PROXY"
+      ],
       "display": "letters"
     },
     "NAW": {
@@ -6795,10 +6807,10 @@
         9,
         9
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/NAW.png",
+      "source_tile": "images/tiles/C6_r11_c09.png",
+      "source_row": 11,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -7761,10 +7773,10 @@
         9,
         1
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/PAR.png",
+      "source_tile": "images/tiles/C7_r01_c09.png",
+      "source_row": 1,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -7775,10 +7787,10 @@
         9,
         2
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/PAP.png",
+      "source_tile": "images/tiles/C7_r02_c09.png",
+      "source_row": 2,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -7789,10 +7801,10 @@
         9,
         3
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/PAG.png",
+      "source_tile": "images/tiles/C7_r03_c09.png",
+      "source_row": 3,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -7803,10 +7815,10 @@
         9,
         4
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/PAB.png",
+      "source_tile": "images/tiles/C7_r05_c09.png",
+      "source_row": 5,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -7817,10 +7829,10 @@
         9,
         5
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/PAY.png",
+      "source_tile": "images/tiles/C7_r07_c09.png",
+      "source_row": 7,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -7831,10 +7843,10 @@
         9,
         6
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/PAO.png",
+      "source_tile": "images/tiles/C7_r08_c09.png",
+      "source_row": 8,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -7845,10 +7857,10 @@
         9,
         7
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/PAV.png",
+      "source_tile": "images/tiles/C7_r09_c09.png",
+      "source_row": 9,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -7859,12 +7871,14 @@
         9,
         8
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/PAS.png",
+      "source_tile": "images/tiles/C7_r10_c09.png",
+      "source_row": 10,
+      "source_column": 9,
       "placeholder": false,
-      "warnings": [],
+      "warnings": [
+        "SILVER: BROWN PROXY"
+      ],
       "display": "letters"
     },
     "PAW": {
@@ -7873,10 +7887,10 @@
         9,
         9
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/PAW.png",
+      "source_tile": "images/tiles/C7_r11_c09.png",
+      "source_row": 11,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -8839,10 +8853,10 @@
         9,
         1
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/RAR.png",
+      "source_tile": "images/tiles/C8_r01_c09.png",
+      "source_row": 1,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -8853,10 +8867,10 @@
         9,
         2
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/RAP.png",
+      "source_tile": "images/tiles/C8_r02_c09.png",
+      "source_row": 2,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -8867,10 +8881,10 @@
         9,
         3
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/RAG.png",
+      "source_tile": "images/tiles/C8_r03_c09.png",
+      "source_row": 3,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -8881,10 +8895,10 @@
         9,
         4
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/RAB.png",
+      "source_tile": "images/tiles/C8_r05_c09.png",
+      "source_row": 5,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -8895,10 +8909,10 @@
         9,
         5
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/RAY.png",
+      "source_tile": "images/tiles/C8_r07_c09.png",
+      "source_row": 7,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -8909,10 +8923,10 @@
         9,
         6
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/RAO.png",
+      "source_tile": "images/tiles/C8_r08_c09.png",
+      "source_row": 8,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -8923,10 +8937,10 @@
         9,
         7
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/RAV.png",
+      "source_tile": "images/tiles/C8_r09_c09.png",
+      "source_row": 9,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -8937,12 +8951,14 @@
         9,
         8
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/RAS.png",
+      "source_tile": "images/tiles/C8_r10_c09.png",
+      "source_row": 10,
+      "source_column": 9,
       "placeholder": false,
-      "warnings": [],
+      "warnings": [
+        "SILVER: BROWN PROXY"
+      ],
       "display": "letters"
     },
     "RAW": {
@@ -8951,10 +8967,10 @@
         9,
         9
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/RAW.png",
+      "source_tile": "images/tiles/C8_r11_c09.png",
+      "source_row": 11,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -9917,10 +9933,10 @@
         9,
         1
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/WAR.png",
+      "source_tile": "images/tiles/C9_r01_c09.png",
+      "source_row": 1,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -9931,10 +9947,10 @@
         9,
         2
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/WAP.png",
+      "source_tile": "images/tiles/C9_r02_c09.png",
+      "source_row": 2,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -9945,10 +9961,10 @@
         9,
         3
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/WAG.png",
+      "source_tile": "images/tiles/C9_r03_c09.png",
+      "source_row": 3,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -9959,10 +9975,10 @@
         9,
         4
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/WAB.png",
+      "source_tile": "images/tiles/C9_r05_c09.png",
+      "source_row": 5,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -9973,10 +9989,10 @@
         9,
         5
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/WAY.png",
+      "source_tile": "images/tiles/C9_r07_c09.png",
+      "source_row": 7,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -9987,10 +10003,10 @@
         9,
         6
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/WAO.png",
+      "source_tile": "images/tiles/C9_r08_c09.png",
+      "source_row": 8,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -10001,10 +10017,10 @@
         9,
         7
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/WAV.png",
+      "source_tile": "images/tiles/C9_r09_c09.png",
+      "source_row": 9,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -10015,12 +10031,14 @@
         9,
         8
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/WAS.png",
+      "source_tile": "images/tiles/C9_r10_c09.png",
+      "source_row": 10,
+      "source_column": 9,
       "placeholder": false,
-      "warnings": [],
+      "warnings": [
+        "SILVER: BROWN PROXY"
+      ],
       "display": "letters"
     },
     "WAW": {
@@ -10029,10 +10047,10 @@
         9,
         9
       ],
-      "path": null,
-      "source_tile": null,
-      "source_row": null,
-      "source_column": null,
+      "path": "images/faces/WAW.png",
+      "source_tile": "images/tiles/C9_r11_c09.png",
+      "source_row": 11,
+      "source_column": 9,
       "placeholder": false,
       "warnings": [],
       "display": "letters"
@@ -10044,6 +10062,6 @@
     "Elephant source begins with a cropped red row; bottom rows of several sheets are slightly truncated. Crops preserve supplied artwork; no invented restoration.",
     "Updated per user request: Cat last type column now uses the uploaded standalone purple Cat column artwork as its direct source.",
     "Cat purple assets now use the uploaded standalone purple Cat column directly. Placeholder and manifest references for Cat + Purple were updated to remove the old black-cat proxy references.",
-    "Art (type value 9, letter A) has no source artwork. All 81 Art combinations are text-only; no image or proxy is loaded. Silver backgrounds retain labeled Brown proxies for non-Art types only."
+    "Art (type value 9, letter A) now has generated artwork derived from the White type assets, recolored orange. All 81 Art combinations use images."
   ]
 }
