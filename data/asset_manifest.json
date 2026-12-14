@@ -1,0 +1,42 @@
+{
+  "notes": [
+    "Sheets are sliced into 120x120 tiles.",
+    "The source sheets provide 8 visible type columns. Current puzzle data still uses type value 9 (Art).",
+    "Type 9 is rendered with the Hologram source tile as a fallback for all characters.",
+    "Cat has a different inferred source-column order than the other characters.",
+    "The current puzzle data uses background values 1-9, which were mapped to the top 9 rows of each sheet."
+  ],
+  "characters": {
+    "1": "Cat",
+    "2": "Eagle",
+    "3": "Elephant",
+    "4": "Fox",
+    "5": "Harpik",
+    "6": "Ninja",
+    "7": "Pig",
+    "8": "Robot",
+    "9": "Wizard"
+  },
+  "types": {
+    "1": "Lava",
+    "2": "Bubblegum",
+    "3": "Diamond",
+    "4": "Hologram",
+    "5": "Gold",
+    "6": "Emerald",
+    "7": "White",
+    "8": "Purple",
+    "9": "Art(fallback\u2192Hologram)"
+  },
+  "background_rows": {
+    "1": "Row 1",
+    "2": "Row 2",
+    "3": "Row 3",
+    "4": "Row 4",
+    "5": "Row 5",
+    "6": "Row 6",
+    "7": "Row 7",
+    "8": "Row 8",
+    "9": "Row 9"
+  }
+}
