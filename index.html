@@ -1,2 +1,80 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Triple Letters 3D Sudoku Cube · L1</title><link rel="stylesheet" href="styles.css"><header><h1>Triple Letters · 3D Sudoku Cube</h1><p>L1 / Puzzle type 4 / 90 exclusive single-attribute layouts / original inventory / character artwork</p></header><main class="layout"><div><section><div class="controls"><div class="field"><label for="assembly">Assembly</label><select id="assembly"></select></div><div class="field"><label for="attribute">Attribute / filter</label><select id="attribute"><option value="0">Character</option><option value="1">Type</option><option value="2">Background</option></select></div><div class="field"><label for="mode">Mode</label><select id="mode"><option>Solution Viewer</option><option>Play</option></select></div></div><div class="controls"><div class="field"><label for="config">Verified configuration / start</label><select id="config"></select></div><button id="load">Load / start</button></div><div id="status"></div><canvas id="cube" aria-label="Rotatable 3D cube assembly"></canvas><div class="controls"><button id="camera">Reset view</button><button id="spin">Auto rotate</button><label>Explode <input id="explode" type="range" min="0" max="1" step="0.1" value="0"></label><label>Zoom <input id="zoom" type="range" min="0.65" max="1.35" step="0.05" value="1"></label></div><div class="controls"><label><input id="ids" type="checkbox" checked> IDs</label><label><input id="art" type="checkbox" checked> Character artwork</label><label><input id="aid" type="checkbox"> Value colors</label><label><input id="upright" type="checkbox"> Upright artwork/text</label><label>Highlight SET <select id="highlight"><option value="">None</option><option>S1</option><option>S2</option><option>S3</option><option>S4</option></select></label><button id="open">Open SET</button><button id="return">Return to whole</button></div><div class="controls"><label>Camera face <select id="view"><option value="">Orbit</option><option>Top</option><option>Bottom</option><option>Front</option><option>Back</option><option>Left</option><option>Right</option></select></label><span class="small">Drag to orbit; scroll to zoom; click a cube to inspect/select.</span></div><p class="artlegend">Artwork mode shows the full triple. Value colors switches to the selected attribute’s diagnostic colors. Art (A) faces now use generated artwork derived from the White type and recolored orange. Labeled proxies indicate missing Silver backgrounds where applicable.</p><div id="unused" class="small"></div></section><section id="playcontrols" hidden><h2>Play / solve</h2><div class="controls"><label>Goal <select id="goal"></select></label><label>Target <select id="target"></select></label></div><div class="controls"><label>Position <select id="selected"></select></label><label>Swap with <select id="swapwith"></select></label><button id="swap">Swap</button><span id="turns"></span></div><div class="controls"><button id="undo">Undo</button><button id="redo">Redo</button><button id="reset">Reset</button><button id="scramble">Random start</button><button id="hintbtn">Hint</button><button id="apply">Apply hint / step</button><button id="playback">Playback</button><button id="stop">Pause / stop</button></div><div id="playstat" class="small"></div><div id="hint" class="small"></div><div class="controls"><button id="export">Export user JSON</button><label>Import user JSON <input id="import" type="file" accept=".json,application/json"></label></div></section><section><h2>Cube inspection</h2><div id="inspect"></div></section></div><div><section><h2>Live validation</h2><div id="validation"></div></section><section><h2>Exterior face grids</h2><div id="grids"></div></section><section><h2>Compare verified layouts</h2><div class="controls"><select id="compare"></select><button id="comparebtn">Compare</button></div><div id="comparison" class="small"></div></section><section><h2>Physical inventory</h2><div id="inventory"></div></section><section><h2>Downloads &amp; conventions</h2><div id="downloads" class="controls"></div><button onclick="print()">Print current grids</button><p class="small">Faces T, B, F, K, L, R; +x Right, +y Top, +z Front. Each physical face has ordered Character / Type / Background values. Uniform means six constant, distinct face values. Sudoku means all different values on each face. No ring rule. A solution is accepted only if exactly one attribute satisfies its goal and both other attributes fail both Uniform and Sudoku. The magnetic compatibility of arbitrary cube rotations is assumed, not engineered or safety-verified. All optimization targets allow fallback.</p><div class="warn">The latest 90 layouts and physical letter triples are unchanged. Art (A) uses generated orange artwork derived from White. Cat Purple uses the supplied purple artwork. Silver backgrounds use Brown-source proxies where applicable. See the asset manifest for exact mappings. Diversity targets are not guaranteed.</div></section></div></main>
-<script src="data/puzzle-data.js"></script><script src="app.js"></script></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WizardCube Learn</title>
+  <meta name="theme-color" content="#241637">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <meta name="description" content="Learn to solve the WizardCube picture-cube puzzle step by step, with a 3D view of every step.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/redesign.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#guide">Skip to the instructions</a>
+
+  <header class="topbar">
+    <button class="topbar__btn topbar__btn--toc" type="button" data-nav="toc" aria-controls="toc" aria-expanded="false">Chapters</button>
+    <button class="brand" data-nav="home" aria-label="WizardCube home">Wizard<span class="brand__accent">Cube</span></button>
+    <button class="topbar__btn desktop-link" data-jump="uniform-picker">Puzzles</button>
+    <button class="topbar__btn desktop-link" data-jump="checklist">Progress</button>
+    <div class="progress" role="progressbar" aria-label="Lessons completed" aria-valuemin="0" aria-valuemax="75" aria-valuenow="0"><span class="progress__fill"></span></div>
+    <p class="topbar__count" id="step-count" aria-live="polite"></p>
+    <nav class="topbar__nav" aria-label="Step navigation">
+      <button class="topbar__btn" type="button" data-nav="prev" aria-label="Previous step">&larr;<span class="topbar__label"> Back</span></button>
+      <button class="topbar__btn topbar__btn--primary" type="button" data-nav="next" aria-label="Next step"><span class="topbar__label">Next </span>&rarr;</button>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <nav class="toc" id="toc" aria-label="Contents"></nav>
+
+    <main class="layout__main">
+      <div class="mobile-lesson" aria-hidden="true"></div>
+      <section class="viewer" aria-labelledby="viewer-heading">
+        <h2 class="visually-hidden" id="viewer-heading">3D view of the cubes</h2>
+        <div class="viewer__stage"><canvas class="viewer__canvas" tabindex="0" role="img" aria-label="3D cubes for this step. Drag to turn, scroll or pinch to zoom, tap a cube to inspect when hints permit. Arrow keys rotate the view."></canvas>
+        <p class="viewer__tip">Drag to turn &middot; scroll or pinch to zoom &middot; tap a cube when available</p></div>
+        <div class="tools" role="toolbar" aria-label="View controls">
+          <label class="camera-label"><span class="visually-hidden">Camera direction</span><select id="camera-preset" aria-label="Camera direction"><option value="orbit">Perspective</option><option value="front">Front</option><option value="back">Back</option><option value="top">Top</option><option value="bottom">Bottom</option><option value="left">Left</option><option value="right">Right</option></select></label>
+          <button class="tools__btn" type="button" data-tool="reset">Reset view</button>
+          <button class="tools__btn" type="button" data-tool="replay">Replay</button>
+          <button class="tools__btn" type="button" data-tool="names" aria-pressed="false">Names</button>
+          <button class="tools__btn" type="button" data-tool="spin" aria-pressed="false">Spin</button>
+          <button class="tools__btn" type="button" data-tool="zoom-in" aria-label="Zoom in">+</button>
+          <button class="tools__btn" type="button" data-tool="zoom-out" aria-label="Zoom out">&minus;</button>
+          <button class="tools__btn" type="button" data-tool="expand" aria-pressed="false">Expand view</button>
+          <button class="tools__btn" type="button" data-tool="explode" aria-pressed="false">Explode</button>
+          <label class="visually-hidden" for="piece-select">Inspect piece</label><select id="piece-select" aria-label="Inspect piece"><option value="">Inspect piece</option></select>
+        </div>
+        <dialog class="cube-card" aria-labelledby="cube-card-title">
+          <button class="cube-card__close" type="button" data-tool="close-card" aria-label="Close">&times;</button>
+          <h3 class="cube-card__title" id="cube-card-title"></h3>
+          <p class="cube-card__note">Its six stickers:</p>
+          <ul class="cube-card__grid"></ul>
+        </dialog>
+      </section>
+
+      <article class="guide" id="guide" tabindex="-1" aria-labelledby="guide-title">
+        <p class="guide__section"></p>
+        <h1 class="guide__title" id="guide-title">WizardCube</h1>
+        
+        <div class="guide__body" aria-live="polite">
+          <p class="guide__loading">Loading the cubes&hellip;</p>
+        </div>
+        <div class="guide__actions" role="group" aria-label="Help and hints"></div>
+        <button class="btn btn--outline complete-lesson" data-nav="complete" aria-pressed="false">Mark lesson complete</button>
+        <nav class="guide__nav" aria-label="Step navigation">
+          <button class="btn btn--outline" type="button" data-nav="prev">&larr; Back</button>
+          <button class="btn" type="button" data-nav="next">Next &rarr;</button>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="notice">WizardCube needs JavaScript to show the cubes.</p></noscript>
+</body>
+</html>
