@@ -154,9 +154,21 @@ button { cursor: pointer; }
   background: #120b20cc; color: #fff; font-weight: 700; font-size: var(--text-sm);
 }
 .tools__btn[aria-pressed="true"] { background: var(--color-gold); border-color: var(--color-gold); color: var(--color-gold-ink); }
+.tools__btn:disabled { opacity: 0.45; cursor: default; }
+.tools__btn--icon { min-width: var(--tap); padding-inline: 0; }
+.tools__btn--hint { background: var(--color-brand); border-color: var(--color-gold); }
+.tools__count { font-weight: 800; color: var(--color-gold); }
+.hintbar {
+  position: absolute; inset: 34px var(--space-2) auto var(--space-2);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+  pointer-events: none;
+}
+.hintbar__status { margin: 0; flex-basis: 100%; color: #fff; font-size: var(--text-sm); font-weight: 700; text-shadow: 0 1px 3px #000a; }
+.hintbar__status:empty { display: none; }
+.viewer__canvas.is-inspecting { cursor: help; }
 
 .cube-card {
-  position: absolute; inset: 44px var(--space-3) auto auto; margin: 0;
+  position: absolute; inset: 96px var(--space-3) auto auto; margin: 0;
   width: min(330px, calc(100% - 2 * var(--space-3)));
   padding: var(--space-3); border: 0; border-radius: var(--radius-lg);
   background: var(--color-surface); color: var(--color-ink);
@@ -179,9 +191,18 @@ button { cursor: pointer; }
 .guide__section { display: inline-flex; align-items: center; gap: 6px; margin-block-end: 6px; font-size: 0.8125rem; font-weight: 800; color: var(--color-ink-soft); }
 .guide__title { font-size: var(--text-title); color: var(--color-brand-ink); margin-block-end: var(--space-3); }
 .guide__body h2, .guide__body h3 { font-size: 1.25rem; margin: var(--space-4) 0 6px; }
-.guide__actions { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-block-end: var(--space-3); }
-.guide__actions:empty { display: none; }
-.guide__actions-label { width: 100%; font-weight: 800; font-size: var(--text-sm); color: var(--color-ink-soft); }
+.guide__options { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-block-end: var(--space-3); }
+.guide__options:empty { display: none; }
+.guide__hints { margin-block-start: var(--space-4); }
+.guide__hints-title { font-size: 1.25rem; margin-block-end: var(--space-2); }
+.guide__hints-list { list-style: none; margin: 0; padding: 0; }
+.guide__hint { border-inline-start: 4px solid var(--color-gold); padding: var(--space-1) 0 var(--space-1) var(--space-3); margin-block-end: var(--space-3); }
+
+/* "What next?" choices */
+.choices { list-style: none; margin: 0 0 var(--space-3); padding: 0; display: grid; gap: var(--space-2); }
+.choice { display: grid; gap: 2px; padding: var(--space-3) var(--space-4); border: 1.5px solid var(--color-brand-ink); border-radius: var(--radius-lg); color: var(--color-ink); text-decoration: none; background: var(--color-tint); }
+.choice b { color: var(--color-brand-ink); font-size: 1.05rem; }
+.choice:hover { border-color: var(--color-gold); background: var(--color-gold-tint); }
 .guide__nav { display: flex; justify-content: space-between; gap: var(--space-3); margin-block-start: 1.1rem; }
 
 /* buttons */
@@ -252,9 +273,7 @@ kbd { border: 1px solid var(--color-line); border-radius: 5px; padding: 0 5px; f
 .tile--solved::after { content: "\2713"; position: absolute; inset: 1px 4px auto auto; font-size: 0.7rem; color: var(--color-gold); }
 .tile--solved:has(input:checked)::after { color: var(--color-gold-ink); }
 .picker__detail h2 { font-size: 1.25rem; margin: var(--space-4) 0 6px; }
-.picker__clue-buttons { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 6px 0 var(--space-3); }
-.picker__clues { list-style: none; margin: 0; padding: 0; }
-.picker__clue { border-inline-start: 4px solid var(--color-gold); padding: var(--space-1) 0 var(--space-1) var(--space-3); margin-block-end: var(--space-3); }
+.picker__note { font-size: 0.9rem; color: var(--color-ink-soft); }
 
 /* ---------- narrow screens ---------- */
 @media (max-width: 1180px) {
@@ -280,4 +299,10 @@ kbd { border: 1px solid var(--color-line); border-radius: 5px; padding: 0 5px; f
 @media (min-width: 821px) {
   body { overflow: hidden; }
   .viewer, .guide { height: 100%; }
+}
+
+@media (max-width: 420px) {
+  .tools { gap: 4px; }
+  .tools__btn { padding-inline: 0.55rem; }
+  .tools__btn--icon { min-width: 40px; }
 }

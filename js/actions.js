@@ -1,4 +1,3 @@
-import { hintIndex } from './hints.js';
 // State transitions. Each function takes the current state (and data where needed) and returns a patch.
 // Nothing here touches the DOM.
 
@@ -13,43 +12,46 @@ export const goToStep = (state, data, index, reducedMotion) => {
   const { id, scene } = data.steps[step];
   return {
     step,
-    action: null,
+    hint: 0,
+    option: null,
     view: DEFAULT_VIEW,
     sceneStartedAt: now(),
     cubeCard: null,
     tocOpen: false,
-    lastLesson: id === "welcome" ? state.lastLesson : id,
     spin: Boolean(scene.spin) && !reducedMotion,
     seen: state.seen.includes(id) ? state.seen : [...state.seen, id],
   };
 };
 
-export const pressAction = (state, k, count) => ({ action: hintIndex((state.action ?? -1)+1,k+1,count,true), sceneStartedAt: now(), cubeCard: null });
+// ---------- hints (revealed one at a time from the 3D viewer) and independent view options ----------
+export const nextHint = (state, total) => (state.hint < total ? { hint: state.hint + 1, option: null, sceneStartedAt: now(), cubeCard: null } : null);
+export const previousHint = (state) => (state.hint > 0 ? { hint: state.hint - 1, sceneStartedAt: now(), cubeCard: null } : null);
+export const pressOption = (state, k) => ({ option: state.option === k ? null : k, hint: 0, sceneStartedAt: now(), cubeCard: null });
 
+// ---------- viewer ----------
 /** Trait names on stickers: the user's choice wins, otherwise the scene decides. */
 export const namesOn = (state, scene) => state.names ?? (scene?.tag != null);
 export const toggleNames = (state, scene) => ({ names: !namesOn(state, scene) });
 export const toggleSpin = (state) => ({ spin: !state.spin });
+export const toggleInspect = (state) => ({ inspect: !state.inspect, cubeCard: null });
 export const resetView = () => ({ view: DEFAULT_VIEW });
 export const replay = () => ({ sceneStartedAt: now() });
 export const rotateView = (state, dYaw, dPitch) => ({
-  view: { ...state.view, yaw: state.view.yaw + dYaw, pitch: clamp(state.view.pitch + dPitch, -90, 90) },
+  view: { ...state.view, yaw: state.view.yaw + dYaw, pitch: clamp(state.view.pitch + dPitch, -85, 85) },
 });
 export const zoomBy = (state, factor) => ({ view: { ...state.view, zoom: clamp(state.view.zoom * factor, ZOOM_MIN, ZOOM_MAX) } });
 export const setZoom = (state, zoom) => ({ view: { ...state.view, zoom: clamp(zoom, ZOOM_MIN, ZOOM_MAX) } });
-
-export const openCubeCard = (cube) => ({ cubeCard: cube });
+export const openCubeCard = (state, cube) => (state.inspect ? { cubeCard: cube } : null);
 export const closeCubeCard = () => ({ cubeCard: null });
 export const toggleToc = (state) => ({ tocOpen: !state.tocOpen });
 
-// ---------- puzzle pickers ('easy' = 3x3x3 Uniform, 'expert' = Sudoku for sets or the large cube) ----------
-export const chooseTrait = (state, mode, a) => ({ [mode]: { ...state[mode], a, i: null, clue: 0 }, cubeCard: null, sceneStartedAt: now() });
-export const chooseAssembly = (state, asm) => ({ expert: { ...state.expert, asm, i: null, clue: 0 }, cubeCard: null, sceneStartedAt: now(), view: DEFAULT_VIEW });
-export const choosePuzzle = (state, mode, i) => ({ [mode]: { ...state[mode], i, clue: 0 }, cubeCard: null, sceneStartedAt: now(), view: DEFAULT_VIEW, spin: false });
-export const toggleClue = (state, mode, k) => {
-  const { clue } = state[mode];
-  return { [mode]: { ...state[mode], clue: hintIndex(clue,k,7) }, cubeCard: null, sceneStartedAt: now() };
-};
+// ---------- puzzle picker: { mode: 'easy' | 'expert', asm: 'S1'..'S4' | 'W', a: trait index, i: puzzle index } ----------
+const pick = (state, patch, extra = {}) => ({ picker: { ...state.picker, ...patch }, hint: 0, sceneStartedAt: now(), cubeCard: null, ...extra });
+export const chooseMode = (state, mode) => pick(state, { mode, i: null });
+export const chooseAssembly = (state, asm) => pick(state, { asm, i: null }, { view: DEFAULT_VIEW });
+export const chooseTrait = (state, a) => pick(state, { a, i: null });
+export const choosePuzzle = (state, i) => pick(state, { i }, { view: DEFAULT_VIEW, spin: false });
 
+export const solvedKey = ({ picker: { mode, asm, a, i } }) => `${mode}-${asm}-${a}-${i}`;
 export const toggleCheck = (state, key) => ({ checks: { ...state.checks, [key]: !state.checks[key] } });
 export const setSetColor = (state, set, color) => ({ setColors: { ...state.setColors, [set]: color } });

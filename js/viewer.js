@@ -1,4 +1,3 @@
-import { faceAllowed, inspectionAllowed } from './hints.js';
 // Canvas 2D renderer for the cubes (orthographic, painter's algorithm) and its pointer controls.
 // The viewer owns no application state: it draws whatever scene and view it is given and reports
 // gestures through callbacks.
@@ -12,7 +11,7 @@ const LIGHT = (() => {
 })();
 const ease = (t) => (t <= 0 ? 0 : t >= 1 ? 1 : 1 - (1 - t) ** 3);
 
-export const createViewer = ({ canvas, sprite, cubes, reducedMotion, onRotate, onZoomBy, onSetZoom, onReset, onPick, onInvalidate = () => {} }) => {
+export const createViewer = ({ canvas, sprite, cubes, reducedMotion, onRotate, onZoomBy, onSetZoom, onReset, onPick }) => {
   const ctx = canvas.getContext('2d');
   const quats = cubes.rots.map(matToQuat);
   const fits = new WeakMap();
@@ -29,7 +28,6 @@ export const createViewer = ({ canvas, sprite, cubes, reducedMotion, onRotate, o
     const h = Math.round(r.height * dpr);
     if (w !== canvas.width || h !== canvas.height) { canvas.width = w; canvas.height = h; }
     size = { w: r.width, h: r.height, dpr };
-    onInvalidate();
   };
   const resizeObserver = new ResizeObserver(resize);
   resizeObserver.observe(canvas);
@@ -64,12 +62,12 @@ export const createViewer = ({ canvas, sprite, cubes, reducedMotion, onRotate, o
     let p = [it.x, it.y, it.z];
     let q = quats[it.o];
     if (it.anim) {
-      const k = reducedMotion ? 1 : ease((elapsed - (it.anim.delay ?? 0)) / duration);
+      const k = ease((elapsed - (it.anim.delay ?? 0)) / duration);
       const f = it.anim.from;
       p = [f[0] + (it.x - f[0]) * k, f[1] + (it.y - f[1]) * k + Math.sin(Math.PI * k) * 0.9, f[2] + (it.z - f[2]) * k];
       if (it.anim.fromO !== undefined) q = slerp(quats[it.anim.fromO], quats[it.o], k);
     }
-    if (it.lift) p = [p[0], p[1] + 0.7 + (reducedMotion ? 0 : Math.sin(elapsed / 300) * 0.08), p[2]];
+    if (it.lift) p = [p[0], p[1] + 0.7 + Math.sin(elapsed / 300) * 0.08, p[2]];
     return { p, m: quatToMat(q) };
   };
 
@@ -105,7 +103,7 @@ export const createViewer = ({ canvas, sprite, cubes, reducedMotion, onRotate, o
     shadow.addColorStop(1, '#00000000');
     c.fillStyle = shadow;
     c.beginPath();
-    c.ellipse(floor[0], floor[1], rad * 0.95, rad * 0.95 * Math.max(0.15, Math.abs(Math.sin((view.pitch * Math.PI) / 180))), 0, 0, Math.PI * 2);
+    c.ellipse(floor[0], floor[1], rad * 0.95, rad * 0.95 * Math.max(0.15, Math.sin((view.pitch * Math.PI) / 180)), 0, 0, Math.PI * 2);
     c.fill();
 
     const identity = cubes.rots[0];
@@ -115,7 +113,7 @@ export const createViewer = ({ canvas, sprite, cubes, reducedMotion, onRotate, o
     ].map((e) => ({ ...e, depth: project(e.pose.p)[2] }))
       .sort((a, b) => a.depth - b.depth);
 
-    const pulse = 1;
+    const pulse = 0.55 + 0.45 * Math.sin(now / 260);
     const mask = scene.mask ?? null;
     const tag = names && scene.tag != null ? scene.tag : null;
     hitFaces = [];
@@ -151,7 +149,7 @@ export const createViewer = ({ canvas, sprite, cubes, reducedMotion, onRotate, o
         c.globalAlpha = it.dim ? 0.38 : 1;
         c.fillStyle = setColors[cubes.set[it.c]];
         c.fillRect(0, 0, 100, 100);
-        const showSticker = faceAllowed(scene, d, it) && (!mask || d === faceIndexOf(mulMatVec(cubes.rots[it.o], NORMALS[f])));
+        const showSticker = !mask || mask.includes(d);
         if (showSticker && sprite.complete && sprite.naturalWidth) {
           const ts = sprite.naturalWidth / cubes.sprite.cols;
           c.drawImage(sprite, (face.i % cubes.sprite.cols) * ts, Math.floor(face.i / cubes.sprite.cols) * ts, ts, ts, 5, 5, 90, 90);
@@ -187,7 +185,7 @@ export const createViewer = ({ canvas, sprite, cubes, reducedMotion, onRotate, o
         }
         c.globalAlpha = 1;
         const quad = [[0, 0], [100, 0], [100, 100], [0, 100]].map(([u, v]) => [tl[0] + (a[0] * u) / 100 + (b[0] * v) / 100, tl[1] + (a[1] * u) / 100 + (b[1] * v) / 100]);
-        if (inspectionAllowed(scene)) hitFaces.push({ cube: it.c, quad });
+        hitFaces.push({ cube: it.c, quad });
       }
     }
 
@@ -245,7 +243,7 @@ export const createViewer = ({ canvas, sprite, cubes, reducedMotion, onRotate, o
     const prev = pointers.get(e.pointerId);
     if (!prev) return;
     pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
-    if (pointers.size === 2 && pinch && pinch.dist > 0) {
+    if (pointers.size === 2 && pinch) {
       const [a, b] = [...pointers.values()];
       onSetZoom((pinch.zoom * Math.hypot(a.x - b.x, a.y - b.y)) / pinch.dist);
       if (press) press.moved = true;

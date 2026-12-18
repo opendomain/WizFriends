@@ -1,7 +1,10 @@
-// Derives the 3D scene for the current state. Scenes are plain data:
+// Derives the 3D scene and the hint list for the current state. Scenes are plain data:
 // { n, items: [{ c, o, x, y, z, hl?, dim?, lift?, anim? }], ghosts?, mask?, tag?, labels?, spin? }
 import { positionCenter, range1 } from './geometry.js';
-import { EASY_CLUES, expertClues, previouslyShown, shownPositions } from './clues.js';
+import { cluesFor, escapeHtml, shownPositions } from './clues.js';
+
+const TRAIT_KEYS = ['C', 'T', 'BG'];
+const ASSEMBLIES = ['S1', 'S2', 'S3', 'S4', 'W'];
 
 const seededRandom = (seed) => {
   let r = seed * 9301 + 49297;
@@ -25,54 +28,62 @@ const mixedUp = (n, state, seed, tag) => {
 
 /** Positions `shown` of a solution in place; `added` ones are outlined and fly in. */
 const placed = (n, state, shown, added, tag) => {
-  const set = new Set(shown);
   const items = shown.map((p) => {
     const [c, o] = state[p - 1];
     const [x, y, z] = positionCenter(n, p);
     const isNew = added.includes(p);
-    return { c, o, x, y, z, hl: isNew ? 'all' : null, anim: isNew ? { from: [x * 2.4, y + 4, z * 2.4], delay: 40 * added.indexOf(p) } : undefined };
+    return { c, o, x, y, z, hl: isNew ? 'all' : null, anim: isNew ? { from: [x * 2.4, y + 4, z * 2.4], delay: 70 * added.indexOf(p) } : undefined };
   });
-  return { n, items, ghosts: range1(n ** 3).filter((p) => !set.has(p)), tag };
+  return { n, items, ghosts: range1(n ** 3).filter((p) => !shown.includes(p)), tag };
 };
 
-const pickerScene = (n, state, clues, clueCount, seed, tag) => {
-  const shown = shownPositions(clues, clueCount);
-  if (!shown) return mixedUp(n, state, seed, tag);
-  const before = new Set(previouslyShown(clues, clueCount));
-  return placed(n, state, shown, shown.filter((p) => !before.has(p)), tag);
+/** The solution currently open in the picker, or null. */
+export const pickedPuzzle = (state, data) => {
+  const { mode, asm, a, i } = state.picker;
+  if (!data.steps[state.step].picker || i === null) return null;
+  return { mode, asm, a, i, n: asm === 'W' ? 3 : 2, solution: data.puzzles[mode][asm][TRAIT_KEYS[a]][i] };
 };
 
-const TRAIT_KEYS = ['C', 'T', 'BG'];
-const ASSEMBLIES = ['S1', 'S2', 'S3', 'S4', 'W'];
+/**
+ * Hints available right now: [{ label, html }]. Step hints come from data; picker hints are the clues of the
+ * open puzzle.
+ */
+export const currentHints = (state, data) => {
+  const puzzle = pickedPuzzle(state, data);
+  if (puzzle) {
+    return cluesFor(puzzle).map((clue) => ({ label: clue.title, html: () => clue.text(data, puzzle.solution, puzzle.a) }));
+  }
+  return data.steps[state.step].hints.map((h) => ({ label: h.label, html: () => h.note ?? '' }));
+};
 
 const deriveScene = (state, data) => {
   const step = data.steps[state.step];
-  if (step.picker === 'easy' && state.easy.i !== null) {
-    const { a, i, clue } = state.easy;
-    const puzzle = data.easy[TRAIT_KEYS[a]][i];
-    return pickerScene(3, puzzle.state, EASY_CLUES, clue, i + 7 * a + 1, a);
+  const puzzle = pickedPuzzle(state, data);
+  if (puzzle) {
+    const { n, solution, a, i, mode, asm } = puzzle;
+    const clues = cluesFor(puzzle);
+    const shown = shownPositions(clues, state.hint);
+    if (!shown) return mixedUp(n, solution, i + 11 * a + 3 * ASSEMBLIES.indexOf(asm) + (mode === 'easy' ? 1 : 101), a);
+    const before = shownPositions(clues, state.hint - 1) ?? [];
+    return placed(n, solution, shown, shown.filter((p) => !before.includes(p)), a);
   }
-  if (step.picker === 'expert' && state.expert.i !== null) {
-    const { asm, a, i, clue } = state.expert;
-    const solution = data.expert[asm][TRAIT_KEYS[a]][i];
-    const n = asm === 'W' ? 3 : 2;
-    return pickerScene(n, solution, expertClues(asm), clue, i + 11 * a + 3 * ASSEMBLIES.indexOf(asm) + 1, a);
-  }
-  if (state.action !== null && step.actions[state.action]) return step.actions[state.action].scene;
+  if (state.hint > 0 && step.hints[state.hint - 1]) return step.hints[state.hint - 1].scene;
+  if (state.option !== null && step.options[state.option]) return step.options[state.option].scene;
   return step.scene;
 };
 
 // Memoised so the same state slice always yields the same scene object (the viewer caches by identity).
 let lastKey = '';
-let lastData = null;
 let lastScene = null;
 export const currentScene = (state, data) => {
-  const { easy, expert } = state;
-  const key = [state.step, state.action, easy.a, easy.i, easy.clue, expert.asm, expert.a, expert.i, expert.clue].join('|');
-  if (key !== lastKey || data !== lastData) {
-    lastData = data;
+  const { mode, asm, a, i } = state.picker;
+  const key = [state.step, state.hint, state.option, mode, asm, a, i].join('|');
+  if (key !== lastKey) {
     lastKey = key;
     lastScene = deriveScene(state, data);
   }
   return lastScene;
 };
+
+export const describePuzzle = (data, { mode, asm, a, i }) =>
+  `${asm === 'W' ? 'Large cube' : escapeHtml(data.cubes.setName[asm])} &middot; ${mode === 'easy' ? 'Easy' : 'Expert'} ${escapeHtml(data.cubes.traits[a])} puzzle ${i + 1}`;
